@@ -9,8 +9,8 @@ Redis server (for Resque) is on redistogo.com
 ### Todo
 
 * Figure out why I can't create more than 1 worker with Foreman (V)
-* Secure /resque
-* Secure admin
+* Secure /resque (V)
+* Secure admin (V)
 * More stats in admin
  * Resque jobs running?
  * Is everything cached? (V)
