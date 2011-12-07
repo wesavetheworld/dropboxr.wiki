@@ -8,7 +8,7 @@ Redis server (for Resque) is on redistogo.com
 * Secure /resque (V)
 * Secure admin (V)
 * More stats in admin
- * Resque jobs running?
+ * Resque jobs running? (V)
  * Is everything cached? (V)
 
 ## Cleanup
