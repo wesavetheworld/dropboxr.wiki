@@ -20,5 +20,6 @@ Allow deletion (excluding) of album and photos.
 
 ## 1.3 Generic install
 Allow a full installation:
+
 * User can use his own Dropbox application keys
 * User can set up his own admin credentials
